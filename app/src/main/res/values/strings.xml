@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">livix</string>
+    <string name="qr_code_for_visitor_pass">QR Code for Visitor Pass</string>
+    <string name="complaint_photo_preview">photo</string>
+    <string name="photo_attached">photo attached</string>
+</resources>

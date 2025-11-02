@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "218882576152",
+    "project_id": "livix-bd1f7",
+    "storage_bucket": "livix-bd1f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218882576152:android:00461081c6235be666986d",
+        "android_client_info": {
+          "package_name": "com.example.livix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeX2bv2LMunlpBw57sBNkuf8rv5Q5KKKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
