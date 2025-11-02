@@ -53,7 +53,11 @@ dependencies {
 
     // For FileProvider (needed for sharing)
     implementation 'androidx.core:core:1.6.0'
-    
+
     implementation 'com.google.firebase:firebase-storage' // For image upload
+
+    // Add Glide for Image Loading
+    implementation 'com.github.bumptech.glide:glide:4.14.2'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.14.2'
 
 }
